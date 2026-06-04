@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Home Food Better Life",
+    "slug": "home-food-better-life",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#206A4F"
+      }
+    }
+  }
+}
+

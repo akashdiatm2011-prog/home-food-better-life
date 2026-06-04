@@ -1,0 +1,17 @@
+{
+  "name": "home-food-better-life",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "web:dev": "npm --workspace @home-food/web run dev --",
+    "mobile:start": "npm --workspace @home-food/mobile run start --",
+    "build:web": "npm --workspace @home-food/web run build",
+    "typecheck:web": "npm --workspace @home-food/web run typecheck",
+    "typecheck:mobile": "npm --workspace @home-food/mobile run typecheck",
+    "ci": "npm run typecheck:web && npm run typecheck:mobile && npm run build:web"
+  }
+}
