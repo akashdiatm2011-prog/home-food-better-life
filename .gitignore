@@ -6,8 +6,8 @@ coverage
 .expo
 .eas
 .turbo
+*.tsbuildinfo
 *.log
 .env
 .env.local
 .env.*.local
-
