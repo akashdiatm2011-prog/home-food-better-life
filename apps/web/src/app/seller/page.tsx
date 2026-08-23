@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { RoleGate } from "@/components/role-gate";
+import { SignOutButton } from "@/components/sign-out-button";
 
 const listings = [
   {
@@ -19,7 +21,7 @@ const listings = [
   },
 ];
 
-export default function SellerPage() {
+function SellerDashboard() {
   return (
     <main>
       <nav className="topbar" aria-label="Seller navigation">
@@ -29,7 +31,7 @@ export default function SellerPage() {
           </Link>
           <strong>Seller Page</strong>
         </div>
-        <button type="button">Today&apos;s Orders</button>
+        <SignOutButton />
       </nav>
 
       <section className="hero">
@@ -113,4 +115,8 @@ export default function SellerPage() {
       </section>
     </main>
   );
+}
+
+export default function SellerPage() {
+  return <RoleGate allowedRoles={["vendor"]}><SellerDashboard /></RoleGate>;
 }

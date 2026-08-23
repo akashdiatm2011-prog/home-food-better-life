@@ -1,10 +1,16 @@
-# Home Food Better Life
+# FoodFlow (current repository: Home Food Better Life)
 
-A low-cost MVP for a local homemade food marketplace.
+An incremental food-delivery platform foundation. The current implementation is a low-cost MVP for a local homemade-food marketplace; the architecture is being expanded under the FoodFlow product direction.
 
 Vendors can publish food they prepared today with price, available quantity, quality notes, pickup details, and delivery options. Buyers can discover nearby food, book it, pay online, and either collect it themselves or pay a clearly shown delivery charge.
 
-## MVP Stack
+## Architecture and roadmap
+
+The Phase 1 product requirements, decisions, system context, high-level architecture, data ownership, and risk controls are documented in [`docs/phase-1-foundation.md`](docs/phase-1-foundation.md) and [`docs/architecture.md`](docs/architecture.md).
+
+The app is intentionally not being turned into a complete microservice platform at once. It validates the marketplace first, then introduces a modular backend and extracts services only when justified.
+
+## Current MVP stack
 
 - Web: Next.js or React web app
 - Mobile: Expo React Native app

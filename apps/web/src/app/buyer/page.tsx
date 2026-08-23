@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { RoleGate } from "@/components/role-gate";
+import { SignOutButton } from "@/components/sign-out-button";
 
 const buyerListings = [
   {
@@ -38,7 +40,7 @@ const platformCharge = 10;
 const tax = 0;
 const total = subtotal + deliveryCharge + platformCharge + tax;
 
-export default function BuyerPage() {
+function BuyerDashboard() {
   return (
     <main>
       <nav className="topbar" aria-label="Buyer navigation">
@@ -48,9 +50,7 @@ export default function BuyerPage() {
           </Link>
           <strong>Buyer Page</strong>
         </div>
-        <Link className="ghost button-link" href="/buyer/login">
-          Logout
-        </Link>
+        <SignOutButton />
       </nav>
 
       <section className="buyer-hero">
@@ -142,4 +142,8 @@ export default function BuyerPage() {
       </section>
     </main>
   );
+}
+
+export default function BuyerPage() {
+  return <RoleGate allowedRoles={["buyer"]}><BuyerDashboard /></RoleGate>;
 }
